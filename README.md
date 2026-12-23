@@ -126,5 +126,3 @@ tests and documentation, and the VS Code setup.
 
 **Verified by me on macOS.** All 13 tests and 11 sample cases passed, and the
 web app approved order ORD-0004.
-**Also verified by me.** I ran the current version on macOS: all 13 tests and
-11 sample cases passed, and the web app worked.
